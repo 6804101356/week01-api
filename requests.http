@@ -1,0 +1,40 @@
+GET https://jsonplaceholder.typicode.com/users
+
+###
+
+GET https://jsonplaceholder.typicode.com/users/3
+
+###
+
+GET https://jsonplaceholder.typicode.com/users/9999
+
+###
+
+GET https://jsonplaceholder.typicode.com/posts?userId=1
+
+###
+
+POST https://jsonplaceholder.typicode.com/posts
+Content-Type: application/json
+
+{
+  "title": "csmju",
+  "body": "I am computer science",
+  "userId": 1
+}
+
+###
+
+PUT https://jsonplaceholder.typicode.com/posts/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "title": "csmju",
+  "body": "I am computer science",
+  "userId": 1
+}
+
+###
+
+DELETE https://jsonplaceholder.typicode.com/posts/1
